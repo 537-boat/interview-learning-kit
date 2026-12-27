@@ -1,0 +1,30 @@
+{
+  "levels": {
+    "D001": null,
+    "D002": null,
+    "D003": null
+  },
+  "history": [],
+  "generated": {
+    "03-个人复习资料/示例/基础.md": "c3cb69c21e1fa901267b7d8fa67637b4c78ab8cc6d9c26ff3084e208b6e88b5d",
+    "学习进度.md": "42c63cbaa9a1cdeae17705c4e415ab256ab7153f13bd32cdd7a9a7b02f25247b"
+  },
+  "saved": 0,
+  "checkpoint": null,
+  "version": 2,
+  "summary": {
+    "计划": "demo",
+    "计划名称": "三题体验",
+    "当前轮次": 1,
+    "总题数": 3,
+    "题库总数": 3,
+    "未入计划": 0,
+    "各轮已达标": [
+      0,
+      0,
+      0
+    ],
+    "记录数": 0,
+    "待复测": []
+  }
+}

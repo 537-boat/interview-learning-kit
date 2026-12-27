@@ -1,0 +1,4 @@
+interface:
+  display_name: "面试学习"
+  short_description: "按题教学、随机复习、模拟面试，并在切换对话后从原题接着学"
+  default_prompt: "使用 $interview-learning 读取当前项目的学习断点，每次只问我一道题。"
